@@ -67,10 +67,8 @@ def preproc_doc(doc, s_w):
     doc = [replace_accents(word) for word in doc]
     
     return doc
-
-w_d = '/Users/jonathan/Library/CloudStorage/OneDrive-UniversidaddeGuanajuato/UG/DIE/profesor_invitado/2025_AD/MD/data/'
+w_d = 'C:\\Users\\luish\\Desktop\\UGTO\\DICIS\\5\\Minería de Datos\\teams\\data\\'
 i_f = w_d + 'tweets.csv'
-
 # Leer tweets
 df = pd.read_csv(i_f)
 

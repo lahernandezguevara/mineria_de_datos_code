@@ -20,7 +20,7 @@ def getWordSet(l_tweets):
     return set(all_tweets.split(' '))
 
 import pandas as pd
-w_d = '/Users/jonathan/Library/CloudStorage/OneDrive-UniversidaddeGuanajuato/UG/DIE/profesor_invitado/2025_AD/MD/data/'
+w_d = 'C:\\Users\\luish\\Desktop\\UGTO\\DICIS\\5\\Minería de Datos\\teams\\data\\'
 i_f = w_d + 'tweets_processed.csv'
 
 # Leer tweets

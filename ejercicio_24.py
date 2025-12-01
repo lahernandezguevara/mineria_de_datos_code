@@ -9,6 +9,7 @@ Created on Mon Oct 27 09:43:39 2025
 incluir la eliminación de palabras vacías (stopwords)
 mediante la librería NLTK.
 """
+
 from nltk.corpus import stopwords
 import pandas as pd
 import re
@@ -33,7 +34,7 @@ def remove_stopwords(words, s_sw):
                if word not in s_sw]
     return words_p
 
-w_d = '/Users/jonathan/Library/CloudStorage/OneDrive-UniversidaddeGuanajuato/UG/DIE/profesor_invitado/2025_AD/MD/data/'
+w_d = 'C:\\Users\\luish\\Desktop\\UGTO\\DICIS\\5\\Minería de Datos\\teams\\data\\'
 i_f = w_d + 'tweets.csv'
 
 # Leer tweets

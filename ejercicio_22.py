@@ -24,7 +24,7 @@ import re
 #     texto_p = texto_p.replace('ú', 'u')
 #     return texto_p
 
-w_d = '/Users/jonathan/Library/CloudStorage/OneDrive-UniversidaddeGuanajuato/UG/DIE/profesor_invitado/2025_AD/MD/data/'
+w_d = 'C:\\Users\\luish\\Desktop\\UGTO\\DICIS\\5\\Minería de Datos\\teams\\data\\'
 i_f = w_d + 'tweets.csv'
 
 # Leer tweets

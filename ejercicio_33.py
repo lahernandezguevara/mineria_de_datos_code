@@ -74,7 +74,7 @@ def probBernoulli(d_words, N_ci=1):
         bernoulli_proba[w] = proba_cond
     return bernoulli_proba
 
-w_d = '/Users/jonathan/Library/CloudStorage/OneDrive-UniversidaddeGuanajuato/UG/DIE/profesor_invitado/2025_AD/MD/data/'
+w_d = 'C:\\Users\\luish\\Desktop\\UGTO\\DICIS\\5\\Minería de Datos\\teams\\data\\'
 i_f = w_d + 'tweets_processed.csv'
 
 # Leer tweets
